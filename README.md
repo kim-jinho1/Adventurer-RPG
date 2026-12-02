@@ -120,6 +120,14 @@ Android 실기기에서 프로파일러로 병목을 찾아 줄여 나간 **모�
 단계마다 [`cs-review`](.claude/skills/cs-review/SKILL.md)로 리뷰하고 → 지적을 반영하고 → 컴파일하고 → 직접 플레이로 확인한 뒤 커밋했습니다.
 리뷰에서 실제로 잡은 예로 채집 보상 넘침 개수가 누적되는 버그, 장비 불러오기 버그가 있습니다.
 
+**구조를 다시 짤 때** — 수집 · 제작 첫 버전은 에이전트가 빠르게 만들었지만 제가 설명할 수 없는 구조여서 다시 짰습니다. 고칠 곳 정리와 리뷰는 에이전트가, 구조 선택과 코드 작성은 제가 했습니다.
+
+![수집 · 제작을 다시 짠 과정 (AI / 나)](Docs/ai-process/rpg_refactor.png)
+
+**최적화할 때** — 에이전트가 질문하며 다음 실험을 제안하고, 실험할지 정하고 결과를 해석한 건 제가 했습니다.
+
+![GPU 병목을 찾은 과정 (AI / 나)](Docs/ai-process/rpg_gpu.png)
+
 ## 의존성 (이 저장소에 포함되지 않음)
 
 Unity Behavior · Cinemachine · Input System · URP · TextMesh Pro · BroAudio
